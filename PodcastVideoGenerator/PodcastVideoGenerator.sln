@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PodcastVideoGenerator", "PodcastVideoGenerator.csproj", "{5E31BE34-69A9-CD8D-42C8-479A43B7630F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5E31BE34-69A9-CD8D-42C8-479A43B7630F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E31BE34-69A9-CD8D-42C8-479A43B7630F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E31BE34-69A9-CD8D-42C8-479A43B7630F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E31BE34-69A9-CD8D-42C8-479A43B7630F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {50DE6564-97C1-47BD-AB52-FB1542CAE122}
+	EndGlobalSection
+EndGlobal
